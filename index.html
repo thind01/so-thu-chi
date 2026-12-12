@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="Ứng dụng quản lý thu chi cá nhân, lưu dữ liệu trên thiết bị.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Sổ Thu Chi</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">₫</div>
+      <div class="brand-copy">
+        <div class="brand-title">Sổ Thu Chi</div>
+        <div class="brand-subtitle">Tài chính cá nhân</div>
+      </div>
+      <div class="local-pill"><span class="status-dot"></span> Lưu trên máy</div>
+    </header>
+
+    <main id="app-view" class="main-content" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Điều hướng chính">
+      <button class="nav-item active" data-view="dashboard" aria-label="Tổng quan"><span class="nav-icon">⌂</span><span>Tổng quan</span></button>
+      <button class="nav-item" data-view="transactions" aria-label="Giao dịch"><span class="nav-icon">⇄</span><span>Giao dịch</span></button>
+      <button class="nav-item nav-add" data-action="quick-add" aria-label="Thêm giao dịch"><span>＋</span></button>
+      <button class="nav-item" data-view="accounts" aria-label="Tài khoản"><span class="nav-icon">▣</span><span>Tài khoản</span></button>
+      <button class="nav-item" data-view="more" aria-label="Khác"><span class="nav-icon">•••</span><span>Khác</span></button>
+    </nav>
+  </div>
+
+  <dialog id="app-modal" class="app-modal">
+    <div id="modal-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <input id="restore-file" type="file" accept="application/json,.json" hidden>
+  <script src="./app.js" defer></script>
+</body>
+</html>
